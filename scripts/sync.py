@@ -56,6 +56,7 @@ out = ["# Research by Trevor Rosato", "",
 for date, p, slug, doi in rows:
     links = f"[full text](papers/{slug}.md) · [original]({SITE}/{slug}/)" + (f" · [DOI](https://doi.org/{doi})" if doi else "")
     out.append(f"| {date} | **{p['title']}**<br>{p['dek']} | {p.get('kind','report').capitalize()} | {links} |")
+out += ["", "## Mathematics", "", "- **Fixed-Degree Moduli of Surjective Keller Maps: Ramification Torelli, Collision Geometry, and Rigidity of One-Slot Frames** (preprint, 2026). Full text and exact SymPy verifiers: [trevor050/fixed-degree-keller-moduli](https://github.com/trevor050/fixed-degree-keller-moduli) · [DOI 10.5281/zenodo.21463528](https://doi.org/10.5281/zenodo.21463528)"]
 out += ["", "## Code", "",
         "- [steerscan](https://github.com/trevor050/steerscan): detector for adversarially optimized images aimed at vision-language models (PyPI).",
         "- [inkling-tps](https://github.com/trevor050/inkling-tps): llama.cpp patch series for running Inkling 2 Mini on a 12 GB GPU.",

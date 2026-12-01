@@ -26,6 +26,10 @@ Trevor Rosato: [trevorrosato.com](https://trevorrosato.com/about) · [ORCID](htt
 | 2026-10-27 | **Models are agents now. Treat them like it.**<br>Our first tutor ended every turn by filling out one large structured form, because the cost math said it should. Letting it work like an agent and simply answer cut its output by more than half and made a new kind of teaching possible. We think the reason is distribution fit. | Essay | [full text](papers/models-are-agents.md) · [original](https://research.honorlyai.com/models-are-agents/) |
 | 2026-10-27 | **Opening the notebook**<br>We have spent the past few months running experiments while building an AI tutor for schools, on how it should teach, what it should remember, why it follows its rules, and what it costs to run. Most of that work lived in benchmark scripts and internal notes. Starting today, we publish it. | Note | [full text](papers/opening-the-notebook.md) · [original](https://research.honorlyai.com/opening-the-notebook/) |
 
+## Mathematics
+
+- **Fixed-Degree Moduli of Surjective Keller Maps: Ramification Torelli, Collision Geometry, and Rigidity of One-Slot Frames** (preprint, 2026). Full text and exact SymPy verifiers: [trevor050/fixed-degree-keller-moduli](https://github.com/trevor050/fixed-degree-keller-moduli) · [DOI 10.5281/zenodo.21463528](https://doi.org/10.5281/zenodo.21463528)
+
 ## Code
 
 - [steerscan](https://github.com/trevor050/steerscan): detector for adversarially optimized images aimed at vision-language models (PyPI).
