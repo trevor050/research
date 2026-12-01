@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this work, please cite the original paper page or its DOI."
+title: "Research by Trevor Rosato (Honorly Research)"
+type: dataset
+authors:
+  - family-names: Rosato
+    given-names: Trevor
+    affiliation: HonorlyAI
+    orcid: "https://orcid.org/0009-0006-5083-3555"
+    website: "https://trevorrosato.com"
+url: "https://research.honorlyai.com"
+repository-code: "https://github.com/trevor050/research"
